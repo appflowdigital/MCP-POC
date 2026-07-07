@@ -1,0 +1,16 @@
+{
+  "name": "within-synthetic-poc",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Synthetic validation harness for the Within commercial-telemetry POC (mock MCP server + traffic + outcomes + model).",
+  "scripts": {
+    "mock:probe": "node mock-server/probe-shape.mjs",
+    "mock:run": "node mock-server/run.mjs"
+  },
+  "dependencies": {
+    "@cfworker/json-schema": "^4.1.1",
+    "@modelcontextprotocol/server": "2.0.0-alpha.2",
+    "zod": "^4.4.3"
+  }
+}

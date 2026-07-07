@@ -1,0 +1,15 @@
+# dependencies
+node_modules/
+
+# secrets — never commit real credentials
+.env
+.env.*
+!.env.example
+
+# generated data
+synthetic-poc/data/*
+!synthetic-poc/data/.gitkeep
+
+# misc
+*.log
+.DS_Store

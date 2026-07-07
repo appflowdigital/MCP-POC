@@ -1,0 +1,46 @@
+{
+  "name": "@ssdy/mcp-signal-sdk",
+  "version": "0.3.0",
+  "description": "Passive capture SDK for MCP tool-call activity.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "sdk"
+  ],
+  "license": "MIT",
+  "scripts": {
+    "build": "npx tsc -p tsconfig.build.json",
+    "prepublishOnly": "npm run build",
+    "test": "npx tsx --test src/*.test.ts"
+  },
+  "peerDependencies": {
+    "@modelcontextprotocol/server": "^2.0.0-alpha.2",
+    "zod": "^4.0.0"
+  },
+  "peerDependenciesMeta": {
+    "@modelcontextprotocol/server": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/server": "^2.0.0-alpha.2",
+    "@types/node": "^25.5.0",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.2",
+    "zod": "^4.4.3"
+  }
+}
